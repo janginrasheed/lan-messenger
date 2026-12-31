@@ -60,7 +60,7 @@
                         <!-- Default configuration for running with: mvn clean javafx:run -->
                         <id>default-cli</id>
                         <configuration>
-                            <mainClass>at.fhtw.lanmessenger/at.fhtw.lanmessenger.HelloApplication</mainClass>
+                            <mainClass>at.fhtw.lanmessenger/at.fhtw.lanmessenger.client.ClientApp</mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>
                             <jlinkImageName>app</jlinkImageName>
