@@ -1,0 +1,326 @@
+.root {
+    -fx-font-family: "Segoe UI", "San Francisco", "Helvetica Neue", Arial, sans-serif;
+    -fx-background-color: #ffffff;
+}
+
+.login-container {
+    -fx-background-color: linear-gradient(to bottom, #0084ff, #0066cc);
+    -fx-padding: 40;
+}
+
+.login-title {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.login-label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}
+
+.login-field {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-padding: 12;
+    -fx-font-size: 14px;
+    -fx-border-color: transparent;
+    -fx-border-radius: 8;
+}
+
+.login-field:focused {
+    -fx-border-color: #ffffff;
+    -fx-border-width: 2;
+}
+
+.login-error {
+    -fx-text-fill: #ff6b6b;
+    -fx-font-size: 12px;
+}
+
+.login-status {
+    -fx-text-fill: #e8f4fd;
+    -fx-font-size: 12px;
+}
+
+.login-button {
+    -fx-background-color: white;
+    -fx-text-fill: #0084ff;
+    -fx-background-radius: 8;
+    -fx-padding: 12 30;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.login-button:hover {
+    -fx-background-color: #f0f0f0;
+}
+
+.logout-button {
+    -fx-background-color: #ff3b30;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+    -fx-padding: 8 16;
+    -fx-font-size: 12px;
+    -fx-font-weight: 600;
+    -fx-cursor: hand;
+}
+
+.logout-button:hover {
+    -fx-background-color: #e6342a;
+}
+
+.main-container {
+    -fx-background-color: #f6f6f6;
+}
+
+.user-list {
+    -fx-background-color: white;
+    -fx-border-color: #e5e5e5;
+    -fx-border-width: 0 1 0 0;
+}
+
+.user-list .list-cell {
+    -fx-background-color: white;
+    -fx-padding: 12;
+    -fx-border-color: #f0f0f0;
+    -fx-border-width: 0 0 1 0;
+}
+
+.user-list .list-cell:hover {
+    -fx-background-color: #f5f5f5;
+}
+
+.user-list .list-cell:selected {
+    -fx-background-color: #e8f4fd;
+}
+
+.user-item {
+    -fx-spacing: 10;
+    -fx-alignment: center-left;
+}
+
+.user-avatar {
+    -fx-background-radius: 50%;
+    -fx-min-width: 40px;
+    -fx-min-height: 40px;
+    -fx-max-width: 40px;
+    -fx-max-height: 40px;
+    -fx-background-color: linear-gradient(to bottom right, #0084ff, #00c6ff);
+}
+
+.user-name {
+    -fx-font-size: 14px;
+    -fx-font-weight: 500;
+    -fx-text-fill: #000000;
+}
+
+.user-status {
+    -fx-font-size: 11px;
+    -fx-text-fill: #8e8e93;
+}
+
+.online-indicator {
+    -fx-background-color: #30d158;
+    -fx-background-radius: 50%;
+    -fx-min-width: 10px;
+    -fx-min-height: 10px;
+    -fx-max-width: 10px;
+    -fx-max-height: 10px;
+    -fx-effect: dropshadow(gaussian, rgba(48, 209, 88, 0.6), 4, 0.9, 0, 0);
+}
+
+.offline-indicator {
+    -fx-background-color: #000000;
+    -fx-background-radius: 50%;
+    -fx-min-width: 10px;
+    -fx-min-height: 10px;
+    -fx-max-width: 10px;
+    -fx-max-height: 10px;
+}
+
+.unread-badge {
+    -fx-background-color: #ff3b30;
+    -fx-background-radius: 10;
+    -fx-min-width: 20px;
+    -fx-min-height: 20px;
+    -fx-alignment: center;
+}
+
+.unread-count {
+    -fx-text-fill: white;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.chat-container {
+    -fx-background-color: white;
+}
+
+.chat-header {
+    -fx-background-color: #f6f6f6;
+    -fx-padding: 15;
+    -fx-border-color: #e5e5e5;
+    -fx-border-width: 0 0 1 0;
+}
+
+.chat-username {
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #000000;
+}
+
+.chat-status-text {
+    -fx-font-size: 12px;
+    -fx-text-fill: #8e8e93;
+}
+
+.typing-indicator {
+    -fx-font-size: 12px;
+    -fx-text-fill: #0084ff;
+    -fx-font-style: italic;
+}
+
+.message-area {
+    -fx-background-color: #ffffff;
+    -fx-padding: 10;
+}
+
+.message-container {
+    -fx-padding: 5 10;
+}
+
+.message-sent {
+    -fx-alignment: center-right;
+}
+
+.message-bubble-sent {
+    -fx-background-color: #0084ff;
+    -fx-background-radius: 18;
+    -fx-padding: 10 14;
+    -fx-alignment: center-right;
+    -fx-max-width: 400;
+}
+
+.message-text-sent {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-wrap-text: true;
+}
+
+.message-received {
+    -fx-alignment: center-left;
+}
+
+.message-bubble-received {
+    -fx-background-color: #e5e5ea;
+    -fx-background-radius: 18;
+    -fx-padding: 10 14;
+    -fx-max-width: 400;
+}
+
+.message-text-received {
+    -fx-text-fill: #000000;
+    -fx-font-size: 14px;
+    -fx-wrap-text: true;
+}
+
+.system-message {
+    -fx-alignment: center;
+    -fx-padding: 5;
+}
+
+.system-text {
+    -fx-text-fill: #8e8e93;
+    -fx-font-size: 12px;
+    -fx-font-style: italic;
+}
+
+.message-time {
+    -fx-font-size: 10px;
+    -fx-text-fill: #8e8e93;
+    -fx-padding: 2 0 0 0;
+}
+
+.input-container {
+    -fx-background-color: white;
+    -fx-padding: 10;
+    -fx-spacing: 10;
+    -fx-border-color: #e5e5e5;
+    -fx-border-width: 1 0 0 0;
+}
+
+.message-input {
+    -fx-background-color: #f2f2f7;
+    -fx-background-radius: 18;
+    -fx-padding: 10 15;
+    -fx-font-size: 14px;
+    -fx-border-color: transparent;
+    -fx-prompt-text-fill: #8e8e93;
+}
+
+.message-input:focused {
+    -fx-background-color: #e8e8ed;
+}
+
+.send-button {
+    -fx-background-color: #0084ff;
+    -fx-text-fill: white;
+    -fx-background-radius: 50%;
+    -fx-min-width: 36px;
+    -fx-min-height: 36px;
+    -fx-max-width: 36px;
+    -fx-max-height: 36px;
+    -fx-cursor: hand;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.send-button:hover {
+    -fx-background-color: #0066cc;
+}
+
+.send-button:disabled {
+    -fx-background-color: #c7c7cc;
+    -fx-opacity: 0.5;
+}
+
+.attach-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #8e8e93;
+    -fx-font-size: 18px;
+    -fx-cursor: hand;
+    -fx-padding: 8;
+}
+
+.attach-button:hover {
+    -fx-text-fill: #0084ff;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: white;
+}
+
+.scroll-pane .scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .scroll-bar:vertical .thumb {
+    -fx-background-color: #c7c7cc;
+    -fx-background-radius: 4;
+}
+
+.spacer {
+    -fx-min-height: 10;
+}
+
+.error-text {
+    -fx-text-fill: #ff3b30;
+    -fx-font-size: 12px;
+}
